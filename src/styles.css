@@ -1,0 +1,16 @@
+:root{
+  --bg:#f7f7f8;
+  --card:#ffffff;
+  --accent:#0b63d4;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:var(--text)}
+.app{max-width:980px;margin:24px auto;padding:16px}
+.site-header{text-align:center;margin-bottom:18px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.service-card{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.service-card h2{margin:0 0 8px;font-size:1.1rem;color:var(--accent)}
+.desc{margin:0 0 10px;color:#444}
+.price{font-weight:600}
+.site-footer{text-align:center;margin-top:18px;color:#666}
